@@ -35,7 +35,7 @@
         <dependency>
             <groupId>com.github.Arcaniax</groupId>
             <artifactId>HeadDatabaseAPI</artifactId>
-            <version>1.3.2</version>
+            <version>Master-SNAPSHOT</version>
             <scope>provided</scope>
         </dependency>
     </dependencies>
@@ -46,10 +46,6 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.11.0</version>
-                <configuration>
-                    <source>17</source>
-                    <target>17</target>
-                </configuration>
             </plugin>
         </plugins>
     </build>
